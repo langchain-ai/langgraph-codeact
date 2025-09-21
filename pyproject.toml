@@ -9,7 +9,7 @@ license = {text = "MIT"}
 readme = "README.md"
 requires-python = ">=3.10,<4.0"
 dependencies = [
-    "langgraph>=0.4.5"
+    "langgraph (>=0.6.7,<0.7.0)"
 ]
 
 [build-system]
@@ -18,15 +18,15 @@ build-backend = "pdm.backend"
 
 [dependency-groups]
 dev = [
-    "langchain-anthropic>=0.3.9,<0.4.0",
-    "langchain>=0.3.20,<0.4.0",
-    "langchain-sandbox>=0.0.5,<0.1.0"
+    "langchain-anthropic (>=0.3.20,<0.4.0)",
+    "langchain (>=0.3.27,<0.4.0)",
+    "langchain-sandbox (>=0.0.6,<0.0.7)"
 ]
 test = [
-    "pytest>=8.0.0",
-    "ruff>=0.9.4",
-    "mypy>=1.8.0",
-    "pytest-socket>=0.7.0",
+    "pytest (>=8.4.2,<9.0.0)",
+    "ruff (>=0.13.1,<0.14.0)",
+    "mypy (>=1.18.2,<2.0.0)",
+    "pytest-socket (>=0.7.0,<0.8.0)",
     "types-setuptools>=69.0.0",
 ]
 
